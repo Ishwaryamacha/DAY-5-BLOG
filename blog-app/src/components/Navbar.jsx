@@ -1,0 +1,16 @@
+import React from "react";
+import { Link } from "react-router-dom";
+
+function Navbar() {
+  return (
+    <nav className="nav">
+      <h2 className="logo">📝 BlogApp</h2>
+      <div>
+        <Link to="/" className="nav-btn">Home</Link>
+        <Link to="/create" className="nav-btn">Create</Link>
+      </div>
+    </nav>
+  );
+}
+
+export default Navbar;
